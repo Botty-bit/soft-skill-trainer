@@ -1,0 +1,6 @@
+{
+  "name": "Takt",
+  "description": "Мобильный тренажёр софт-скиллов и английского языка в формате живых диалогов с переводом слов по нажатию и деликатным разбором ответов.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
